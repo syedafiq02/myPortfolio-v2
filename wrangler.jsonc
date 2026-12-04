@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers (static assets) deployment for AFIQ.DEV
+  // Deploy:  npm run deploy   (runs `vite build` then `wrangler deploy`)
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "afiq-dev-portfolio",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    // Client-side routes such as /projects/kareerfit resolve to index.html
+    "not_found_handling": "single-page-application"
+  }
+}

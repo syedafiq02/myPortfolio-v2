@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Syed Afiq — Junior Software Developer | AFIQ.DEV</title>
+    <meta
+      name="description"
+      content="Portfolio of Syed Muhamad Afiq Bin Syed Masohor, a Junior Software Developer, Web Developer and Computer Science (Multimedia Computing) student at Universiti Tun Hussein Onn Malaysia."
+    />
+    <meta name="author" content="Syed Muhamad Afiq Bin Syed Masohor" />
+    <meta name="theme-color" content="#080812" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#F7F7FB" media="(prefers-color-scheme: light)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Syed Afiq — Junior Software Developer" />
+    <meta
+      property="og:description"
+      content="Building digital experiences and software solutions. Featured work: KAREERfit, KRIS KOPSYA and Terpaling Trader."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@300..700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Theme bootstrap: runs before first paint to prevent a flash of the wrong theme. -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('afiq-theme')
+          var theme =
+            saved === 'light' || saved === 'dark'
+              ? saved
+              : window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark'
+          document.documentElement.setAttribute('data-theme', theme)
+          document.documentElement.style.colorScheme = theme
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding:2rem;font-family:sans-serif">
+        Syed Muhamad Afiq Bin Syed Masohor — Junior Software Developer. Please enable JavaScript to view this portfolio,
+        or contact syedafiq308@gmail.com.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
