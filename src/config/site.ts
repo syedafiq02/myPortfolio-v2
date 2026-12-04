@@ -52,8 +52,8 @@ export const hero = {
 export const about = {
   intro: [
     'I am a Computer Science (Multimedia Computing) student with hands-on experience in software development, web application development, and technical problem-solving.',
-    'I enjoy building practical digital solutions, developing application features, improving frontend interfaces, working with existing codebases, and exploring new technologies.',
-    'I am passionate about software development, interactive applications, and creating meaningful digital experiences.',
+    'I have experience developing application features, improving frontend interfaces, working with existing codebases, and troubleshooting software issues. I am familiar with Java, PHP, Lua, HTML, CSS, MySQL, and Git/GitHub, and have collaborated on software projects using AI-assisted development tools.',
+    'I am passionate about building practical, user-focused solutions and continuously expanding my technical skills.',
   ],
   developmentInterests: [
     'Building practical digital solutions',
@@ -74,6 +74,7 @@ export interface Education {
   institution: string
   period: string
   current?: boolean
+  details?: string[]
 }
 
 export const education: Education[] = [
@@ -82,11 +83,19 @@ export const education: Education[] = [
     institution: 'Universiti Tun Hussein Onn Malaysia',
     period: 'October 2023 – Present',
     current: true,
+    details: [
+      'Focusing on Game Development, Application Development and 3D Animation.',
+      'Final Year Project: “MY HeritageLife City: AI-Powered PC Travel Game”.',
+    ],
   },
   {
     qualification: 'Diploma of Information Technology',
     institution: 'Universiti Tun Hussein Onn Malaysia',
     period: 'October 2020 – September 2022',
+    details: [
+      'General Information Technology with introductory 3D Animation experience.',
+      'Final Year Project: a digital version of the maternal health record (Pink Book) to help pregnant mothers in Malaysia track their health information more conveniently.',
+    ],
   },
 ]
 
@@ -109,8 +118,7 @@ export const experience: Experience[] = [
     responsibilities: [
       'Contributed to frontend development and UI improvements for the KAREERfit platform.',
       'Contributed to development and UI improvements, discussions, and requirement-alignment sessions for KRIS KOPSYA.',
-      'Reviewed existing codebases and followed GitHub updates.',
-      'Worked with team development workflows.',
+      'Reviewed existing codebases, followed GitHub updates, and worked with team development workflows.',
     ],
     relatedProjects: ['kareerfit', 'kris-kopsya'],
   },
@@ -120,11 +128,12 @@ export const experience: Experience[] = [
     period: 'February 2023 – August 2026',
     type: 'Server Development',
     responsibilities: [
-      'Developed and customised FiveM servers.',
-      'Configured scripts and managed server resources.',
-      'Modified and integrated Lua-based scripts.',
-      'Troubleshot server performance issues, bugs, and script conflicts.',
-      'Managed server setup, maintenance, and updates.',
+      'Developed and customised FiveM servers for MYRP Legacy, MYRP Official, and MYRP Reborn.',
+      'Configured scripts, optimised performance, and managed server resources.',
+      'Modified and integrated Lua-based scripts to enhance gameplay features and user experience.',
+      'Troubleshot server issues, including performance spikes, bugs, and script conflicts.',
+      'Managed server setup, maintenance, and updates to ensure stable operation.',
+      'Collaborated with players and communities to gather feedback and improve server functionality.',
     ],
   },
   {
@@ -133,10 +142,10 @@ export const experience: Experience[] = [
     period: 'October 2022 – February 2023',
     type: 'Internship',
     responsibilities: [
-      'Performed laptop and desktop PC maintenance.',
-      'Diagnosed hardware and software issues.',
-      'Installed operating systems, drivers, and essential software.',
-      'Provided technical support.',
+      'Performed repair and maintenance for laptops and desktop PCs, including hardware replacement and system servicing.',
+      'Diagnosed and troubleshot hardware and software issues to ensure devices function properly.',
+      'Installed and configured operating systems, drivers, and essential software.',
+      'Provided basic technical support and solutions for customer issues.',
     ],
   },
 ]
@@ -150,6 +159,7 @@ export type SkillIcon =
   | 'chart'
   | 'palette'
   | 'sparkles'
+  | 'languages'
 
 export interface SkillGroup {
   title: string
@@ -170,6 +180,7 @@ export const skillGroups: SkillGroup[] = [
     skills: ['Figma', 'Adobe Illustrator', 'Adobe Photoshop', 'Unity', 'CapCut'],
   },
   { title: 'Development Workflow', icon: 'sparkles', skills: ['AI-assisted coding tools'] },
+  { title: 'Languages', icon: 'languages', skills: ['English', 'Malay'] },
 ]
 
 export const contactSection = {

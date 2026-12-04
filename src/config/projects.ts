@@ -255,7 +255,7 @@ export const otherProjects: OtherProject[] = [
   {
     slug: 'my-heritagelife-city',
     name: 'MY HeritageLife City',
-    category: 'Final Year Project',
+    category: 'AI-Powered PC Travel Game – Final Year Project',
     description:
       'Developing a PC-based travel game that introduces Malaysian heritage and destinations through an interactive experience.',
     thumbnail: '/assets/projects/my-heritagelife-city/thumbnail.webp',

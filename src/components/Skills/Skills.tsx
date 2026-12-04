@@ -1,4 +1,4 @@
-import { BarChart3, Cloud, Code2, Database, GitBranch, Globe, Palette, Sparkles, type LucideIcon } from 'lucide-react'
+import { BarChart3, Cloud, Code2, Database, GitBranch, Globe, Languages, Palette, Sparkles, type LucideIcon } from 'lucide-react'
 import { skillGroups, type SkillIcon } from '@/config/site'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { RevealItem } from '@/components/ui/Reveal'
@@ -12,6 +12,7 @@ const icons: Record<SkillIcon, LucideIcon> = {
   chart: BarChart3,
   palette: Palette,
   sparkles: Sparkles,
+  languages: Languages,
 }
 
 export function Skills() {

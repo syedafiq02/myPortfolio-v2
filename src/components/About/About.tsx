@@ -45,6 +45,16 @@ export function About() {
                   <p className="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-accent-fg">{ed.period}</p>
                   <p className="mt-1.5 font-medium leading-snug text-fg">{ed.qualification}</p>
                   <p className="mt-1 text-sm text-fg-2">{ed.institution}</p>
+                  {ed.details && (
+                    <ul className="mt-2.5 space-y-1.5">
+                      {ed.details.map((d) => (
+                        <li key={d} className="flex items-start gap-2.5 text-sm leading-snug text-fg-2">
+                          <span aria-hidden className="mt-[0.45rem] size-1 shrink-0 rounded-full bg-line-strong" />
+                          {d}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </li>
               ))}
             </ol>
