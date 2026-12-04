@@ -2,7 +2,7 @@ import { ArrowUpRight, Check, Copy, Download, Loader2, Mail } from 'lucide-react
 import { contactSection, isConfiguredUrl, site } from '@/config/site'
 import { useCopyEmail } from '@/hooks/useCopyEmail'
 import { useCvDownload } from '@/hooks/useCvDownload'
-import { GitHubIcon, LinkedInIcon } from '@/components/ui/BrandIcons'
+import { GitHubIcon, LinkedInIcon, WhatsAppIcon } from '@/components/ui/BrandIcons'
 import { Reveal } from '@/components/ui/Reveal'
 
 export function Contact() {
@@ -13,6 +13,7 @@ export function Contact() {
   const socials = [
     { label: 'GitHub', url: site.contact.github, Icon: GitHubIcon },
     { label: 'LinkedIn', url: site.contact.linkedin, Icon: LinkedInIcon },
+    { label: 'WhatsApp', url: site.contact.whatsapp, Icon: WhatsAppIcon },
   ]
 
   return (

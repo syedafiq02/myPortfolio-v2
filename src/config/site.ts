@@ -22,10 +22,10 @@ export const site = {
 
   contact: {
     email: 'syedafiq308@gmail.com',
-    /** TODO: replace with the real GitHub profile URL, e.g. 'https://github.com/your-username'. */
-    github: '',
-    /** TODO: replace with the real LinkedIn profile URL, e.g. 'https://www.linkedin.com/in/your-handle'. */
-    linkedin: '',
+    github: 'https://github.com/syedafiq02',
+    linkedin: 'https://www.linkedin.com/in/syed-muhamad-afiq-syed-masohor-928584410',
+    /** WhatsApp click-to-chat link: 'https://wa.me/<countrycode><number>', digits only. */
+    whatsapp: 'https://wa.me/601154305966',
   },
 
   /**

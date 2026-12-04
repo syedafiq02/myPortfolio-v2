@@ -24,6 +24,7 @@ All content and links live in two files. Components only read from them.
 | Name, title, email, about text, education, experience, skills | `src/config/site.ts` | `site`, `about`, `education`, `experience`, `skillGroups` |
 | **GitHub URL** | `src/config/site.ts` | `site.contact.github` |
 | **LinkedIn URL** | `src/config/site.ts` | `site.contact.linkedin` |
+| **WhatsApp link** | `src/config/site.ts` | `site.contact.whatsapp` (`https://wa.me/<number>`) |
 | Hero status chip ("Open to opportunities") | `src/config/site.ts` | `hero.status` |
 | Profile photo | `src/config/site.ts` | `site.profileImage` |
 | **KAREERfit live URL** | `src/config/projects.ts` | `KAREERFIT_LIVE_URL` |
