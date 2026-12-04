@@ -42,9 +42,11 @@ export const hero = {
   /** Small status chip in the hero. Edit or set to the wording you prefer. */
   status: 'Open to opportunities',
   eyebrow: 'Junior Software Developer',
-  heading: 'Building Digital Experiences & Software Solutions.',
+  heading: 'Engineering Ideas Into Digital Solutions.',
+  /** Professional labels shown as bracketed tags in the hero. */
+  labels: ['Software Development', 'Web Development', 'Multimedia Computing'],
   supporting:
-    "I'm Syed Afiq, a Junior Software Developer passionate about building practical applications, interactive experiences, and digital products.",
+    "I'm Syed Afiq, a Junior Software Developer passionate about building software, developing digital platforms, and exploring technology through practical projects.",
   /** Small technology indicators — taken from the verified skills list. */
   techIndicators: ['Java', 'PHP', 'Lua', 'MySQL', 'Git', 'Cloudflare'],
 }

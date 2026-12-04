@@ -3,24 +3,26 @@ import { site } from '@/config/site'
 
 export function Footer() {
   return (
-    <footer className="border-t border-line">
+    <footer className="relative border-t border-line">
+      <span aria-hidden className="absolute -top-px left-0 h-px w-40 bg-gradient-to-r from-highlight to-transparent" />
       <div className="container-x flex flex-col items-start justify-between gap-6 py-10 sm:flex-row sm:items-center">
         <div>
-          <p className="text-[0.95rem] font-semibold tracking-[0.06em] text-fg">
-            AFIQ<span className="text-accent-fg">.</span>DEV
+          <p className="font-display text-[1rem] font-bold tracking-[0.04em] text-fg">
+            AFIQ<span className="text-highlight">.DEV</span>
           </p>
+          <p className="mt-1 font-mono text-[0.62rem] uppercase tracking-[0.18em] text-muted">Futuristic Engineering</p>
           <p className="mt-2 text-sm text-muted">
             © {new Date().getFullYear()} {site.fullName}
           </p>
         </div>
         <div className="flex items-center gap-4">
-          <a href={`mailto:${site.contact.email}`} className="text-sm text-fg-2 transition-colors hover:text-fg">
+          <a href={`mailto:${site.contact.email}`} className="min-w-0 truncate text-sm text-fg-2 transition-colors hover:text-highlight">
             {site.contact.email}
           </a>
           <button
             type="button"
             onClick={() => window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })}
-            className="grid size-10 cursor-pointer place-items-center rounded-full border border-line bg-surface text-fg-2 transition-all hover:-translate-y-0.5 hover:text-fg"
+            className="grid size-10 cursor-pointer place-items-center rounded-lg border border-line bg-surface text-fg-2 transition-all hover:-translate-y-0.5 hover:border-highlight/50 hover:text-highlight"
             aria-label="Back to top"
           >
             <ArrowUp className="size-4" aria-hidden />

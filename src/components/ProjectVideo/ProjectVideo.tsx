@@ -69,7 +69,7 @@ export function ProjectVideo({ video, projectName, accent, className = '', minim
 
   return (
     <div
-      className={`group/video relative aspect-video w-full overflow-hidden rounded-2xl border border-line bg-bg-2 ${className}`}
+      className={`group/video relative aspect-video w-full overflow-hidden rounded-lg border border-line bg-bg-2 ${className}`}
       style={accentStyle}
     >
       {/* Player */}
@@ -123,8 +123,8 @@ export function ProjectVideo({ video, projectName, accent, className = '', minim
               className="absolute inset-0 flex cursor-pointer items-center justify-center"
               aria-label={`Play ${video.title}`}
             >
-              <span className="relative grid size-16 place-items-center rounded-full border border-white/25 bg-white/10 text-white shadow-[0_10px_40px_-10px_rgba(99,102,241,0.8)] backdrop-blur-md transition-all duration-300 group-hover/video:scale-110 group-hover/video:bg-white/20 sm:size-20">
-                <span className="absolute inset-0 rounded-full bg-gradient-to-br from-[var(--ph-a)] to-[var(--ph-b)] opacity-60" aria-hidden />
+              <span className="relative grid size-16 place-items-center rounded-full border border-white/30 bg-black/30 text-white shadow-[0_0_0_6px_rgba(0,212,255,0.12),0_10px_40px_-8px_rgba(0,212,255,0.6)] backdrop-blur-md transition-all duration-300 group-hover/video:scale-110 group-hover/video:shadow-[0_0_0_10px_rgba(0,212,255,0.14),0_10px_50px_-8px_rgba(0,212,255,0.8)] sm:size-20">
+                <span className="absolute inset-0 rounded-full bg-gradient-to-br from-[var(--ph-a)] to-[var(--ph-b)] opacity-55" aria-hidden />
                 <Play className="relative ml-1 size-6 fill-current sm:size-7" aria-hidden />
               </span>
             </button>
@@ -147,7 +147,7 @@ export function ProjectVideo({ video, projectName, accent, className = '', minim
               className={`pointer-events-none absolute inset-x-0 bottom-0 items-center justify-between gap-3 p-3 sm:p-4 ${available ? 'flex' : 'hidden sm:flex'} ${ink}`}
             >
               <span className="truncate text-sm font-medium">{video.title}</span>
-              <span className={`shrink-0 rounded-full border px-2.5 py-1 font-mono text-[0.65rem] uppercase tracking-wider backdrop-blur ${posterLoaded ? 'border-white/20 bg-black/30' : 'border-line bg-surface'}`}>
+              <span className={`shrink-0 rounded border px-2 py-0.5 font-mono text-[0.65rem] uppercase tracking-wider backdrop-blur ${posterLoaded ? 'border-white/20 bg-black/30' : 'border-line bg-surface'}`}>
                 {available ? 'Video' : 'Placeholder'}
               </span>
             </div>

@@ -129,7 +129,7 @@ export const featuredProjects: FeaturedProject[] = [
       'Career Quest — question cards',
       'Career Quest — personalised results',
     ]),
-    accent: ['#6366F1', '#A78BFA'],
+    accent: ['#00D4FF', '#3B82F6'],
   },
   {
     slug: 'kris-kopsya',
@@ -179,7 +179,7 @@ export const featuredProjects: FeaturedProject[] = [
       'Branch Manager dashboard',
       { caption: 'Branch standee display', fit: 'contain' },
     ]),
-    accent: ['#38BDF8', '#6366F1'],
+    accent: ['#3B82F6', '#00D4FF'],
   },
   {
     slug: 'terpaling-trader',
@@ -220,7 +220,7 @@ export const featuredProjects: FeaturedProject[] = [
       'Marketplace — explore services',
       'Today — live gold chart and economic calendar',
     ]),
-    accent: ['#A78BFA', '#34D399'],
+    accent: ['#22D3EE', '#10B981'],
   },
 ]
 
@@ -241,7 +241,7 @@ export const otherProjects: OtherProject[] = [
     description:
       'Developed a web-based booking and management system for PC and laptop repair services, enabling users to schedule appointments and track repair progress in real time.',
     thumbnail: '/assets/projects/syed-tech-solutions/thumbnail.webp',
-    accent: ['#6366F1', '#38BDF8'],
+    accent: ['#3B82F6', '#22D3EE'],
   },
   {
     slug: 'hoppy-health-adventure',
@@ -250,7 +250,7 @@ export const otherProjects: OtherProject[] = [
     description:
       'Developed an educational game that encourages healthy eating habits through a bunny character collecting healthy food and avoiding unhealthy food.',
     thumbnail: '/assets/projects/hoppy-health-adventure/thumbnail.webp',
-    accent: ['#A78BFA', '#34D399'],
+    accent: ['#22D3EE', '#10B981'],
   },
   {
     slug: 'my-heritagelife-city',
@@ -259,7 +259,7 @@ export const otherProjects: OtherProject[] = [
     description:
       'Developing a PC-based travel game that introduces Malaysian heritage and destinations through an interactive experience.',
     thumbnail: '/assets/projects/my-heritagelife-city/thumbnail.webp',
-    accent: ['#818CF8', '#F59E0B'],
+    accent: ['#00D4FF', '#F59E0B'],
   },
 ]
 

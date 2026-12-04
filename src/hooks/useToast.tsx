@@ -27,7 +27,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
         {toast && (
           <div
             key={toast.id}
-            className="glass-strong absolute left-1/2 flex max-w-[calc(100vw-2rem)] items-center gap-2.5 rounded-full px-4 py-2.5 text-sm text-fg shadow-lift"
+            className="glass-strong absolute left-1/2 flex max-w-[calc(100vw-2rem)] items-center gap-2.5 rounded-lg px-4 py-2.5 text-sm text-fg shadow-lift"
             style={{ animation: 'toast-in 260ms ease-out both' }}
           >
             {toast.kind === 'success' ? (
